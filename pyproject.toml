@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simulateur-trafic-routier"
+version = "1.0.0"
+description = "Un simulateur de trafic routier avec gestion de véhicules, routes et analyses statistiques"
+readme = "README.md"
+authors = [
+    {name = "NadaJoobeur", email = "nadajbr725@gmail.com"}
+]
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+keywords = ["traffic", "simulation", "transport", "routing","vehicle","statistics"]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "coverage>=7.0",
+]
+test = [
+    "pytest>=7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/NadaJoobeur/simulateur-trafic"
+Documentation = "https://github.com/NadaJoobeur/simulateur-trafic/wiki"
+Repository = "https://github.com/NadaJoobeur/simulateur-trafic"
+"Bug Tracker" = "https://github.com/NadaJoobeur/simulateur-trafic/issues"
+
+[project.scripts]
+simulateur-trafic = "simulateur_trafic.main:main"
+
+[tool.setuptools]
+packages = ["simulateur_trafic", "simulateur_trafic.models", "simulateur_trafic.core"]
+
+[tool.setuptools.package-data]
+simulateur_trafic = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --cov=simulateur_trafic --cov-report=term-missing"
