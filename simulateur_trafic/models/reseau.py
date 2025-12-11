@@ -1,4 +1,4 @@
-from models.route import Route
+from simulateur_trafic.models.route import Route
 
 class ReseauRoutier:
     def __init__(self):

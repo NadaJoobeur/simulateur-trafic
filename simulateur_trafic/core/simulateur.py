@@ -1,6 +1,7 @@
 # core/simulateur.py
-from models.reseau import ReseauRoutier
-from core.analyseur import Analyseur
+from ..models.reseau import ReseauRoutier
+from .analyseur import Analyseur
+
 import json
 
 class Simulateur:

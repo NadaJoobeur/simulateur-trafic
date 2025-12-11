@@ -1,8 +1,8 @@
 # tests/test_reseau.py
 import pytest
-from models.reseau import ReseauRoutier
-from models.route import Route
-from models.vehicule import Vehicule
+from simulateur_trafic.models.reseau import ReseauRoutier
+from simulateur_trafic.models.route import Route
+from simulateur_trafic.models.vehicule import Vehicule
 
 
 class TestReseauRoutier:

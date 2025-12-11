@@ -57,3 +57,7 @@ python_files = ["test_*.py"]
 python_classes = ["Test*"]
 python_functions = ["test_*"]
 addopts = "-v --cov=simulateur_trafic --cov-report=term-missing"
+[dependency-groups]
+dev = [
+    "pytest-cov (==4.1.0)"
+]

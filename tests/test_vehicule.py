@@ -1,7 +1,7 @@
 # tests/test_vehicule.py
 import pytest
-from models.vehicule import Vehicule
-from models.route import Route
+from simulateur_trafic.models.vehicule import Vehicule
+from simulateur_trafic.models.route import Route
 
 
 class TestVehicule:

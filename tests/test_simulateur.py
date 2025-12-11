@@ -1,9 +1,9 @@
 # tests/test_simulateur.py
 import pytest
-from core.simulateur import Simulateur
-from models.reseau import ReseauRoutier
-from models.route import Route
-from models.vehicule import Vehicule
+from simulateur_trafic.core.simulateur import Simulateur
+from simulateur_trafic.models.reseau import ReseauRoutier
+from simulateur_trafic.models.route import Route
+from simulateur_trafic.models.vehicule import Vehicule
 
 
 class TestSimulateur:
